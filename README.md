@@ -8,6 +8,13 @@
 
 ## Matin Bodaghi
 
+<!-- Logos from https://github.com/gilbarbara/logos -->
+<p>
+  <a href="mailto:matinbodaghi07@gmail.com"><img src="./assets/icons/google-gmail.svg" width="22" align="absmiddle" alt="" />&nbsp; Gmail</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/matin-bodaghi-369b49247/"><img src="./assets/icons/linkedin-icon.svg" width="20" align="absmiddle" alt="" />&nbsp; LinkedIn</a>
+</p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/aut-gate-dark.png" />
   <img align="right" width="32%" alt="Stipple drawing of the entrance arch at Amirkabir University of Technology" src="./assets/aut-gate-light.png" />
@@ -19,13 +26,22 @@ I’m just getting started with software development and AI. I learn best by bui
 
 I’d love for you to [take a look around my repos](https://github.com/MatinBodaghi?tab=repositories). If you find something you like, a star would mean a lot to me!
 
-<br clear="right" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-circuit-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-circuit-light.svg" />
+    <img alt="Build, debug, repeat. Electrical engineering at Amirkabir University of Technology. Languages I use include C, Python, JavaScript and TypeScript. I work on code search and context selection for AI coding agents." src="./assets/profile-circuit-dark.svg" />
+  </picture>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-circuit-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-circuit-light.svg" />
-  <img alt="Build, debug, repeat. Electrical engineering at Amirkabir University of Technology. Languages I use include C, Python, JavaScript and TypeScript. I work on code search and context selection for AI coding agents." src="./assets/profile-circuit-dark.svg" />
-</picture>
+<p align="center">
+  <img src="./assets/icons/git-icon.svg" height="34" alt="Git" />&nbsp;&nbsp;
+  <img src="./assets/icons/c.svg" height="34" alt="C" />&nbsp;&nbsp;
+  <img src="./assets/icons/python.svg" height="34" alt="Python" />&nbsp;&nbsp;
+  <img src="./assets/icons/javascript.svg" height="34" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/typescript-icon.svg" height="34" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/linux-tux.svg" height="34" alt="Linux" />
+</p>
 
 ### Selected projects
 
