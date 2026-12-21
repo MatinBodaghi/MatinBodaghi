@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="308" viewBox="0 0 840 254" role="img" aria-labelledby="title desc">
+  <title id="title">Matin Bodaghi's profile circuit</title>
+  <desc id="desc">Build, debug, repeat. Electrical engineering at Amirkabir University of Technology. Languages I use include C, Python, JavaScript and TypeScript. I work on code search and context selection for AI coding agents.</desc>
+
+  <rect x="2" y="2" width="836" height="250" rx="10" fill="#141517" stroke="#2a2d32" stroke-width="1.2"/>
+  <g fill="#0a0b0d" stroke="#b8963e" stroke-width="1.4">
+    <circle cx="16" cy="16" r="4.5"/>
+    <circle cx="824" cy="16" r="4.5"/>
+    <circle cx="16" cy="238" r="4.5"/>
+    <circle cx="824" cy="238" r="4.5"/>
+  </g>
+
+  <g fill="none" stroke="#3d3525" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M52 110H46L32 96V60L47 45H75M52 144H46L32 158V194L47 209H75"/>
+    <path d="M112 67V55L101 44H94M174 187V199L185 210H197"/>
+    <path d="M417 92H769L784 77H801M417 168H769L784 153H801M417 244H769L784 229H801"/>
+    <circle cx="79" cy="45" r="4"/>
+    <circle cx="79" cy="209" r="4"/>
+    <circle cx="90" cy="44" r="4"/>
+    <circle cx="201" cy="210" r="4"/>
+    <circle cx="805" cy="77" r="4"/>
+    <circle cx="805" cy="153" r="4"/>
+    <circle cx="805" cy="229" r="4"/>
+  </g>
+
+  <g fill="none" stroke="#786638" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M233 93H246L288 51H331M341 51H382"/>
+    <path d="M233 127H319M353 127H382"/>
+    <path d="M233 161H246L288 203H322M351 203H382"/>
+  </g>
+
+  <g fill="none" stroke="#b8963e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M331 41V61M341 41V61"/>
+    <path d="M319 127L324 119L330 135L336 119L342 135L348 119L353 127"/>
+    <path d="M323 194V212L344 203ZM348 193V213"/>
+  </g>
+  <g fill="#141517" stroke="#b8963e" stroke-width="2.7">
+    <circle cx="388" cy="51" r="6"/>
+    <circle cx="388" cy="127" r="6"/>
+    <circle cx="388" cy="203" r="6"/>
+  </g>
+
+  <g fill="none" stroke="#9ea4ad" stroke-width="4.5" stroke-linecap="round">
+    <path d="M52 93H60M52 110H60M52 127H60M52 144H60M52 161H60"/>
+    <path d="M226 93H234M226 110H234M226 127H234M226 144H234M226 161H234"/>
+    <path d="M81 67V75M112 67V75M143 67V75M174 67V75M205 67V75"/>
+    <path d="M81 179V187M112 179V187M143 179V187M174 179V187M205 179V187"/>
+  </g>
+  <rect x="60" y="75" width="166" height="104" rx="8" fill="#101113" stroke="#b8963e" stroke-width="1.6"/>
+  <circle cx="75" cy="90" r="3" fill="#b8963e"/>
+  <g fill="#e6e6e3" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="24" font-weight="700">
+    <text x="143" y="107">BUILD</text>
+    <text x="143" y="134">DEBUG</text>
+    <text x="143" y="161">REPEAT</text>
+  </g>
+
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <g fill="#e6e6e3" font-size="27" font-weight="650">
+      <text x="416" y="49">Electrical engineering</text>
+      <text x="416" y="125">Languages I use</text>
+      <text x="416" y="201">AI coding agents</text>
+    </g>
+    <g fill="#a3a7ae" font-size="21">
+      <text x="416" y="75">Amirkabir University of Technology</text>
+      <text x="416" y="151">C · Python · JavaScript · TypeScript</text>
+      <text x="416" y="227">Code search · Context selection</text>
+    </g>
+  </g>
+</svg>

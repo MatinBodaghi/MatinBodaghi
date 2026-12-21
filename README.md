@@ -1,4 +1,4 @@
-<a href="https://github.com/MatinBodaghi/pcb-contrib">
+<a href="https://github.com/MatinBodaghi/github-profile-circuit">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dist/pcb-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./dist/pcb-light.svg" />
@@ -6,16 +6,35 @@
   </picture>
 </a>
 
-### Matin Bodaghi
+## Matin Bodaghi
 
-Electrical Engineering student at **Amirkabir University of Technology**.
-Learning by building things and breaking them along the way — focused on developer tooling, AI workflows, and practical automation.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/aut-gate-dark.png" />
+  <img align="right" width="32%" alt="Stipple drawing of the entrance arch at Amirkabir University of Technology" src="./assets/aut-gate-light.png" />
+</picture>
 
-**Stack:** `Rust` · `TypeScript` · `Python` · `Go` · `LaTeX / XePersian` · `GitHub Actions`
+Hey, welcome to my GitHub! 👋 I’m Matin, an electrical engineering student at **Amirkabir University of Technology**.
 
----
+I’m just getting started with software development and AI. I learn best by building things I wish I had, breaking them, and figuring out how to fix them.
 
-### Public Snapshot
+I’d love for you to [take a look around my repos](https://github.com/MatinBodaghi?tab=repositories). If you find something you like, a star would mean a lot to me!
+
+<br clear="right" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-circuit-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-circuit-light.svg" />
+  <img alt="Build, debug, repeat. Electrical engineering at Amirkabir University of Technology. Languages I use include C, Python, JavaScript and TypeScript. I work on code search and context selection for AI coding agents." src="./assets/profile-circuit-dark.svg" />
+</picture>
+
+### Selected projects
+
+- [GitHub Profile Circuit](https://github.com/MatinBodaghi/github-profile-circuit) turns a GitHub contribution calendar into the PCB above.
+- [repotrim](https://github.com/MatinBodaghi/repotrim) selects relevant repository context for AI agents.
+- [AUT Academic Report Template](https://github.com/MatinBodaghi/aut-academic-report-template) is a LaTeX template for AUT reports with XePersian and CircuiTikZ.
+
+<details>
+<summary>Public GitHub stats</summary>
 
 <!-- GITHUB-STATS:START -->
 | Metric | Value |
@@ -29,7 +48,7 @@ Learning by building things and breaking them along the way — focused on devel
 
 | Repository | Language | Stars | Description |
 | :--- | :--- | ---: | :--- |
-| [pcb-contrib](https://github.com/MatinBodaghi/pcb-contrib) | Python | 0 | Minimal, zero-server PCB-style GitHub contribution graph generator & GitHub Action (dark & light SVGs, optional U1 QFP chip, longest-streak pulse). |
+| [github-profile-circuit](https://github.com/MatinBodaghi/github-profile-circuit) | Python | 0 | ⚡ Turn your GitHub contribution graph into an animated printed circuit board. |
 | [aut-academic-report-template](https://github.com/MatinBodaghi/aut-academic-report-template) | TeX | 0 | Modern AUT academic report, paper & project LaTeX template with XePersian, CircuiTikZ and automated GitHub Actions CI/CD. |
 | [aut-wifi-autologin](https://github.com/MatinBodaghi/aut-wifi-autologin) | Python | 0 | — |
 | [repotrim](https://github.com/MatinBodaghi/repotrim) | Rust | 0 | Mathematically optimal codebase context trimmer for AI agents via multiplex graphs and submodular knapsack selection. |
@@ -37,6 +56,6 @@ Learning by building things and breaking them along the way — focused on devel
 <sub>Updated via GitHub REST API on 2026-12-21 21:53 UTC</sub>
 <!-- GITHUB-STATS:END -->
 
----
+</details>
 
-<sub>Contribution board generated daily with [`pcb-contrib`](https://github.com/MatinBodaghi/pcb-contrib) · GitHub Developer Program Member</sub>
+<sub>GitHub Developer Program Member</sub>
