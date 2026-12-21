@@ -1,0 +1,38 @@
+name: Update PCB Contribution Graph
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pcb:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate PCB SVGs
+        uses: MatinBodaghi/pcb-contrib@v1
+        with:
+          username: MatinBodaghi
+          chip_label: MATIN
+          dark_theme: matte-black
+          light_theme: silk-cream
+          out_dark: dist/pcb-dark.svg
+          out_light: dist/pcb-light.svg
+
+      - name: Commit generated SVGs
+        run: |
+          if git diff --quiet dist/; then
+            echo "PCB SVGs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dist/
+          git commit -m "chore: update PCB contribution graph"
+          git push

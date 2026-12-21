@@ -1,9 +1,15 @@
 # Matin Bodaghi
 
-> Draft — keeping this repository private until the profile README and banner are finalized.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/pcb-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./dist/pcb-light.svg" />
+  <img alt="MatinBodaghi PCB contribution graph" src="./dist/pcb-dark.svg" />
+</picture>
+
+> Draft — keeping this repository private until the profile README is finalized.
 
 ## Planned Sections
-- [ ] Custom header banner (light & dark mode)
+- [x] Minimal dual-theme PCB contribution graph (`MatinBodaghi/pcb-contrib@v1`)
 - [ ] Short intro (Electrical Engineering @ AUT, software & tooling)
 - [ ] Core tech stack
 - [ ] Featured projects
