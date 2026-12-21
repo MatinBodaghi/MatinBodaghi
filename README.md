@@ -20,7 +20,7 @@
   <img align="right" width="32%" alt="Stipple drawing of the entrance arch at Amirkabir University of Technology" src="./assets/aut-gate-light.png" />
 </picture>
 
-Hey, welcome to my GitHub! 👋 I’m Matin, an electrical engineering student at **Amirkabir University of Technology**.
+Welcome to my GitHub. I’m Matin, an electrical engineering student at **Amirkabir University of Technology**.
 
 I’m just getting started with software development and AI. I learn best by building things I wish I had, breaking them, and figuring out how to fix them.
 
@@ -46,8 +46,9 @@ I’d love for you to [take a look around my repos](https://github.com/MatinBoda
 ### Selected projects
 
 - [GitHub Profile Circuit](https://github.com/MatinBodaghi/github-profile-circuit) turns a GitHub contribution calendar into the PCB above.
-- [repotrim](https://github.com/MatinBodaghi/repotrim) selects relevant repository context for AI agents.
+- [RepoTrim](https://github.com/MatinBodaghi/repotrim) selects relevant code for AI agents within a token budget.
 - [AUT Academic Report Template](https://github.com/MatinBodaghi/aut-academic-report-template) is a LaTeX template for AUT reports with XePersian and CircuiTikZ.
+- [AUT WiFi AutoLogin](https://github.com/MatinBodaghi/aut-wifi-autologin) signs you in to the university network automatically.
 
 <details>
 <summary>Public GitHub stats</summary>
@@ -55,7 +56,7 @@ I’d love for you to [take a look around my repos](https://github.com/MatinBoda
 <!-- GITHUB-STATS:START -->
 | Metric | Value |
 | :--- | ---: |
-| Public Repositories | 4 |
+| Public Repositories | 5 |
 | Total Stars | 0 |
 | Total Forks | 0 |
 | Followers | 4 |
@@ -64,12 +65,12 @@ I’d love for you to [take a look around my repos](https://github.com/MatinBoda
 
 | Repository | Language | Stars | Description |
 | :--- | :--- | ---: | :--- |
-| [github-profile-circuit](https://github.com/MatinBodaghi/github-profile-circuit) | Python | 0 | ⚡ Turn your GitHub contribution graph into an animated printed circuit board. |
-| [aut-academic-report-template](https://github.com/MatinBodaghi/aut-academic-report-template) | TeX | 0 | Modern AUT academic report, paper & project LaTeX template with XePersian, CircuiTikZ and automated GitHub Actions CI/CD. |
-| [aut-wifi-autologin](https://github.com/MatinBodaghi/aut-wifi-autologin) | Python | 0 | — |
-| [repotrim](https://github.com/MatinBodaghi/repotrim) | Rust | 0 | Mathematically optimal codebase context trimmer for AI agents via multiplex graphs and submodular knapsack selection. |
+| [github-profile-circuit](https://github.com/MatinBodaghi/github-profile-circuit) | Python | 0 | Turn your GitHub contribution graph into an animated printed circuit board. |
+| [aut-academic-report-template](https://github.com/MatinBodaghi/aut-academic-report-template) | TeX | 0 | A LaTeX template for academic reports at Amirkabir University of Technology, with XePersian, CircuiTikZ and automated PDF builds. |
+| [aut-wifi-autologin](https://github.com/MatinBodaghi/aut-wifi-autologin) | Python | 0 | Automatically sign in to the campus network at Amirkabir University of Technology. |
+| [repotrim](https://github.com/MatinBodaghi/repotrim) | Rust | 0 | A Rust tool that selects relevant code for AI coding agents within a token budget. |
 
-<sub>Updated via GitHub REST API on 2026-12-21 21:53 UTC</sub>
+<sub>Updated via GitHub REST API on 2026-12-21 22:44 UTC</sub>
 <!-- GITHUB-STATS:END -->
 
 </details>
