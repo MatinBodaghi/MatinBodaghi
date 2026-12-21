@@ -12,7 +12,7 @@
 <p>
   <a href="mailto:matinbodaghi07@gmail.com"><img src="./assets/icons/google-gmail.svg" width="22" align="absmiddle" alt="" />&nbsp; Gmail</a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/matin-bodaghi-369b49247/"><img src="./assets/icons/linkedin-icon.svg" width="20" align="absmiddle" alt="" />&nbsp; LinkedIn</a>
+  <a href="https://www.linkedin.com/in/matinbodaghi"><img src="./assets/icons/linkedin-icon.svg" width="20" align="absmiddle" alt="" />&nbsp; LinkedIn</a>
 </p>
 
 <picture>
