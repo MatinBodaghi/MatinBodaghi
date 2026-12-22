@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 224" width="1020" height="224" role="img" aria-label="PCB contribution graph for @MatinBodaghi">
-<style>.pcb-pulse{stroke-dasharray:26 190;animation:pcbFlow 5.6s linear infinite;}.pcb-pulse-bus{stroke-dasharray:18 140;animation:pcbFlow 4.2s linear infinite;}@keyframes pcbFlow{from{stroke-dashoffset:216;}to{stroke-dashoffset:0;}}@media (prefers-reduced-motion: reduce){.pcb-pulse,.pcb-pulse-bus{display:none;}}</style>
+<style>.pcb-pulse-halo{stroke-dasharray:95 1055;animation:pcbHalo 4.8s linear infinite;}.pcb-pulse-body{stroke-dasharray:48 1102;animation:pcbBody 4.8s linear infinite;}.pcb-pulse-head{stroke-dasharray:12 1138;animation:pcbHead 4.8s linear infinite;}@keyframes pcbHalo{from{stroke-dashoffset:95;}to{stroke-dashoffset:-1055;}}@keyframes pcbBody{from{stroke-dashoffset:48;}to{stroke-dashoffset:-1102;}}@keyframes pcbHead{from{stroke-dashoffset:12;}to{stroke-dashoffset:-1138;}}@media (prefers-reduced-motion: reduce){.pcb-pulse-halo,.pcb-pulse-body,.pcb-pulse-head{display:none;}}</style>
 <rect x="2" y="2" width="1016" height="220" rx="12" fill="#f5f4ef" stroke="#d6d3c9" stroke-width="1.4"/>
 <circle cx="19.0" cy="19.0" r="6.2" fill="none" stroke="#c59f3c" stroke-width="1.6" opacity="0.82"/><circle cx="19.0" cy="19.0" r="3.2" fill="#d8d5cc"/>
 <circle cx="1001.0" cy="19.0" r="6.2" fill="none" stroke="#c59f3c" stroke-width="1.6" opacity="0.82"/><circle cx="1001.0" cy="19.0" r="3.2" fill="#d8d5cc"/>
@@ -19,15 +19,15 @@
 <text x="799.7" y="59" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" fill="#6b6e72">Oct</text>
 <text x="862.5" y="59" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" fill="#6b6e72">Nov</text>
 <text x="941.0" y="59" font-family="ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" fill="#6b6e72">Dec</text>
+<line x1="161.8" y1="91.5" x2="978.1" y2="91.5" stroke="#dcd9ce" stroke-width="1.2" opacity="0.45"/>
+<line x1="161.8" y1="122.8" x2="978.1" y2="122.8" stroke="#dcd9ce" stroke-width="1.2" opacity="0.45"/>
+<line x1="161.8" y1="154.2" x2="978.1" y2="154.2" stroke="#dcd9ce" stroke-width="1.2" opacity="0.45"/>
 <path d="M 129.0 89.8 L 145.0 89.8 L 151.3 75.8 L 161.8 75.8" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
 <path d="M 129.0 100.8 L 145.0 100.8 L 149.2 91.5 L 161.8 91.5" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-<path d="M 129.0 100.8 L 145.0 100.8 L 149.2 91.5 L 161.8 91.5" fill="none" stroke="#1d7a49" stroke-width="1.8" stroke-linecap="round" opacity="0.82" class="pcb-pulse-bus" style="animation-delay:0.55s"/>
 <path d="M 129.0 111.8 L 145.0 111.8 L 147.1 107.2 L 161.8 107.2" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-<path d="M 129.0 122.8 L 145.0 122.8 L 145.0 122.8 L 161.8 122.8" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-<path d="M 129.0 122.8 L 145.0 122.8 L 145.0 122.8 L 161.8 122.8" fill="none" stroke="#1d7a49" stroke-width="1.8" stroke-linecap="round" opacity="0.82" class="pcb-pulse-bus" style="animation-delay:1.65s"/>
+<path d="M 129.0 122.8 L 161.8 122.8" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
 <path d="M 129.0 133.8 L 145.0 133.8 L 147.1 138.6 L 161.8 138.6" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
 <path d="M 129.0 144.8 L 145.0 144.8 L 149.2 154.2 L 161.8 154.2" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
-<path d="M 129.0 144.8 L 145.0 144.8 L 149.2 154.2 L 161.8 154.2" fill="none" stroke="#1d7a49" stroke-width="1.8" stroke-linecap="round" opacity="0.82" class="pcb-pulse-bus" style="animation-delay:2.75s"/>
 <path d="M 129.0 155.8 L 145.0 155.8 L 151.3 169.9 L 161.8 169.9" fill="none" stroke="#b8c9bc" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
 <rect x="43.3" y="71.8" width="3.4" height="7" rx="0.5" fill="#8f96a0"/><rect x="43.3" y="166.8" width="3.4" height="7" rx="0.5" fill="#8f96a0"/><rect x="27.0" y="88.1" width="7" height="3.4" rx="0.5" fill="#8f96a0"/><rect x="122.0" y="88.1" width="7" height="3.4" rx="0.5" fill="#8f96a0"/>
 <rect x="54.3" y="71.8" width="3.4" height="7" rx="0.5" fill="#8f96a0"/><rect x="54.3" y="166.8" width="3.4" height="7" rx="0.5" fill="#8f96a0"/><rect x="27.0" y="99.1" width="7" height="3.4" rx="0.5" fill="#8f96a0"/><rect x="122.0" y="99.1" width="7" height="3.4" rx="0.5" fill="#8f96a0"/>
@@ -262,7 +262,15 @@
 <line x1="962.4" y1="138.6" x2="962.4" y2="154.2" stroke="#b8c9bc" stroke-width="2.4"/>
 <line x1="962.4" y1="154.2" x2="962.4" y2="169.9" stroke="#dcd9ce" stroke-width="1.6"/>
 <line x1="978.1" y1="91.5" x2="978.1" y2="107.2" stroke="#b8c9bc" stroke-width="2.4"/>
-<path d="M711.2,122.8 L711.2,138.6 L711.2,154.2 L711.2,169.9 L726.9,75.8 L726.9,91.5 L726.9,107.2 L726.9,122.8 L726.9,138.6 L726.9,154.2 L726.9,169.9 L742.6,75.8 L742.6,91.5 L742.6,107.2 L742.6,122.8 L742.6,138.6 L742.6,154.2 L742.6,169.9 L758.4,75.8 L758.4,91.5 L758.4,107.2 L758.4,122.8 L758.4,138.6 L758.4,154.2 L758.4,169.9 L774.0,75.8 L774.0,91.5 L774.0,107.2 L774.0,122.8 L774.0,138.6 L774.0,154.2 L774.0,169.9 L789.8,75.8 L789.8,91.5 L789.8,107.2 L789.8,122.8 L789.8,138.6 L789.8,154.2 L789.8,169.9 L805.4,75.8" fill="none" stroke="#1d7a49" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" class="pcb-pulse"/>
+<path d="M 129.0 100.8 L 145.0 100.8 L 149.2 91.5 L 978.1 91.5" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.18" class="pcb-pulse-halo" style="animation-duration:4.80s;animation-delay:0.00s"/>
+<path d="M 129.0 100.8 L 145.0 100.8 L 149.2 91.5 L 978.1 91.5" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" opacity="0.58" class="pcb-pulse-body" style="animation-duration:4.80s;animation-delay:0.00s"/>
+<path d="M 129.0 100.8 L 145.0 100.8 L 149.2 91.5 L 978.1 91.5" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.98" class="pcb-pulse-head" style="animation-duration:4.80s;animation-delay:0.00s"/>
+<path d="M 129.0 122.8 L 978.1 122.8" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.18" class="pcb-pulse-halo" style="animation-duration:5.40s;animation-delay:1.80s"/>
+<path d="M 129.0 122.8 L 978.1 122.8" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" opacity="0.58" class="pcb-pulse-body" style="animation-duration:5.40s;animation-delay:1.80s"/>
+<path d="M 129.0 122.8 L 978.1 122.8" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.98" class="pcb-pulse-head" style="animation-duration:5.40s;animation-delay:1.80s"/>
+<path d="M 129.0 144.8 L 145.0 144.8 L 149.2 154.2 L 978.1 154.2" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round" opacity="0.18" class="pcb-pulse-halo" style="animation-duration:4.60s;animation-delay:3.20s"/>
+<path d="M 129.0 144.8 L 145.0 144.8 L 149.2 154.2 L 978.1 154.2" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" opacity="0.58" class="pcb-pulse-body" style="animation-duration:4.60s;animation-delay:3.20s"/>
+<path d="M 129.0 144.8 L 145.0 144.8 L 149.2 154.2 L 978.1 154.2" pathLength="1000" fill="none" stroke="#1d7a49" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.98" class="pcb-pulse-head" style="animation-duration:4.60s;animation-delay:3.20s"/>
 <circle cx="161.8" cy="75.8" r="2.1" fill="#d8d5cc" stroke="#d6d3c9" stroke-width="0.9"/>
 <circle cx="161.8" cy="91.5" r="2.1" fill="#d8d5cc" stroke="#d6d3c9" stroke-width="0.9"/>
 <circle cx="161.8" cy="107.2" r="2.1" fill="#d8d5cc" stroke="#d6d3c9" stroke-width="0.9"/>
