@@ -56,21 +56,21 @@ I’d love for you to [take a look around my repos](https://github.com/MatinBoda
 <!-- GITHUB-STATS:START -->
 | Metric | Value |
 | :--- | ---: |
-| Public Repositories | 5 |
-| Total Stars | 0 |
+| Public Repositories | 7 |
+| Total Stars | 4 |
 | Total Forks | 0 |
 | Followers | 4 |
 
-**Top Languages:** `Python` (2), `TeX` (1), `Rust` (1)
+**Top Languages:** `Python` (2), `Rust` (1), `TeX` (1)
 
 | Repository | Language | Stars | Description |
 | :--- | :--- | ---: | :--- |
-| [github-profile-circuit](https://github.com/MatinBodaghi/github-profile-circuit) | Python | 0 | Turn your GitHub contribution graph into an animated printed circuit board. |
-| [aut-academic-report-template](https://github.com/MatinBodaghi/aut-academic-report-template) | TeX | 0 | A LaTeX template for academic reports at Amirkabir University of Technology, with XePersian, CircuiTikZ and automated PDF builds. |
-| [aut-wifi-autologin](https://github.com/MatinBodaghi/aut-wifi-autologin) | Python | 0 | Automatically sign in to the campus network at Amirkabir University of Technology. |
-| [repotrim](https://github.com/MatinBodaghi/repotrim) | Rust | 0 | A Rust tool that selects relevant code for AI coding agents within a token budget. |
+| [github-profile-circuit](https://github.com/MatinBodaghi/github-profile-circuit) | Python | 1 | Turn your GitHub contribution graph into an animated printed circuit board. |
+| [aut-academic-report-template](https://github.com/MatinBodaghi/aut-academic-report-template) | TeX | 1 | A LaTeX template for academic reports at Amirkabir University of Technology, with XePersian, CircuiTikZ and automated PDF builds. |
+| [aut-wifi-autologin](https://github.com/MatinBodaghi/aut-wifi-autologin) | Python | 1 | Automatically sign in to the campus network at Amirkabir University of Technology. |
+| [repotrim](https://github.com/MatinBodaghi/repotrim) | Rust | 1 | A Rust tool that selects relevant code for AI coding agents within a token budget. |
 
-<sub>Updated via GitHub REST API on 2026-12-22 04:49 UTC</sub>
+<sub>Updated via GitHub REST API on 2026-12-23 03:58 UTC</sub>
 <!-- GITHUB-STATS:END -->
 
 </details>
