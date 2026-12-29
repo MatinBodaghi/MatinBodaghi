@@ -59,7 +59,7 @@ I’d love for you to [take a look around my repos](https://github.com/MatinBoda
 | Public Repositories | 7 |
 | Total Stars | 4 |
 | Total Forks | 0 |
-| Followers | 4 |
+| Followers | 5 |
 
 **Top Languages:** `Python` (2), `Rust` (1), `TeX` (1)
 
@@ -70,7 +70,7 @@ I’d love for you to [take a look around my repos](https://github.com/MatinBoda
 | [aut-wifi-autologin](https://github.com/MatinBodaghi/aut-wifi-autologin) | Python | 1 | Automatically sign in to the campus network at Amirkabir University of Technology. |
 | [repotrim](https://github.com/MatinBodaghi/repotrim) | Rust | 1 | A Rust tool that selects relevant code for AI coding agents within a token budget. |
 
-<sub>Updated via GitHub REST API on 2026-12-28 03:51 UTC</sub>
+<sub>Updated via GitHub REST API on 2026-12-29 05:15 UTC</sub>
 <!-- GITHUB-STATS:END -->
 
 </details>
